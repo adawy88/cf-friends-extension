@@ -63,7 +63,3 @@ If it does not work:
 ## Privacy
 
 The extension stores your API credentials and favorites locally in Chrome. API requests are sent to Codeforces. The developer does not receive or collect these credentials through the extension.
-
-## License
-
-Add the license you choose before publishing or sharing the project publicly.
