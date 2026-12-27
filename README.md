@@ -29,7 +29,7 @@ CF Friends is a Chrome extension that helps you follow your Codeforces friends.
 3. Open Chrome and go to `chrome://extensions`.
 4. Turn on **Developer mode**.
 5. Click **Load unpacked**.
-6. Select the extracted [Chrome](./Chrome) folder.
+6. Select the extracted Chrome folder.
 
 Pin CF Friends from the Extensions menu if you want to find it quickly.
 
