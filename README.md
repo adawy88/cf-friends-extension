@@ -14,6 +14,13 @@ CF Friends is a Chrome extension that helps you follow your Codeforces friends.
 - Mark favorite friends with a star.
 - Open a friend's Codeforces profile.
 - Show the number of online friends on the extension icon.
+- Friend groups:
+  - Create custom groups of friends.
+  - Add or remove friends from one or more groups.
+  - Filter friends using the group selector.
+  - Edit the selected group or delete it directly from the groups bar.
+  - After deletion, undo the action or dismiss the confirmation with **Skip**.
+  - Deletion confirmations automatically disappear after a 5-second countdown.
 
 ## Download and install
 
